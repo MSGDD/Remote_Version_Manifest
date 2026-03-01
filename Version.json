@@ -3,5 +3,6 @@
   "channel": "mvt",
   "forceUpdate": true,
   "downloadUrl": "https://space.bilibili.com/400973488",
-  "updateNotes": "first version"
+  "updateNotes": "first version",
+  "remark":"这是一个备注,不参与游戏中的版本验证"
 }
